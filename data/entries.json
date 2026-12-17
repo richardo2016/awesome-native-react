@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-16T07:43:05.386Z",
+ "updatedAt": "2026-12-17T20:34:45.591Z",
  "source": "jondot/awesome-react-native (frozen 2021-04) + 2026 audit additions",
  "entries": [
   {
@@ -61,10 +61,10 @@
    "category": "Continuous Integration",
    "section": "Articles",
    "desc": "A React Native template for building solid applications 🐙, using JavaScript 💛 or Typescript 💙 (you choose).",
-   "stars": 5560,
+   "stars": 5558,
    "pushedAt": "2026-06-30T10:48:00Z",
    "archived": false,
-   "npmWk": 64,
+   "npmWk": 69,
    "topics": [
     "react-native",
     "react-native-boilerplate",
@@ -82,10 +82,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "Lottie wrapper for React Native.",
-   "stars": 17234,
+   "stars": 17232,
    "pushedAt": "2026-12-08T12:21:14Z",
    "archived": false,
-   "npmWk": 2447156,
+   "npmWk": 2469907,
    "topics": [
     "bodymovin",
     "animations",
@@ -101,7 +101,7 @@
    "section": "Components",
    "desc": "It makes it very simple to use SVG icons in your React and React-Native projects.",
    "stars": 245,
-   "pushedAt": "2026-10-25T19:04:11Z",
+   "pushedAt": "2026-12-16T19:14:17Z",
    "archived": false,
    "topics": [
     "icomoon",
@@ -120,10 +120,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "Customizable Icons for React Native with support for image source and full styling.",
-   "stars": 17928,
-   "pushedAt": "2026-12-15T21:12:21Z",
+   "stars": 17927,
+   "pushedAt": "2026-12-17T15:34:48Z",
    "archived": false,
-   "npmWk": 751670,
+   "npmWk": 772362,
    "topics": [
     "react-native",
     "icon",
@@ -137,10 +137,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "React Native Mapview component for iOS + Android",
-   "stars": 16019,
+   "stars": 16020,
    "pushedAt": "2026-12-15T21:42:09Z",
    "archived": false,
-   "npmWk": 2031607,
+   "npmWk": 2030323,
    "topics": [
     "react-native",
     "maps",
@@ -153,10 +153,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "The best Swiper component for React Native.",
-   "stars": 10474,
+   "stars": 10472,
    "pushedAt": "2026-02-01T13:04:07Z",
    "archived": false,
-   "npmWk": 55742,
+   "npmWk": 58234,
    "topics": [
     "swipe",
     "react-native",
@@ -172,7 +172,7 @@
    "stars": 14455,
    "pushedAt": "2026-12-15T21:41:08Z",
    "archived": false,
-   "npmWk": 92102,
+   "npmWk": 95527,
    "topics": [
     "react-native",
     "chat",
@@ -185,10 +185,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "Tabbed navigation that you can swipe between, each tab can have  its own ScrollView and maintain its own scroll position between swipes. Pleasantly animated. Customizable tab bar",
-   "stars": 6940,
+   "stars": 6939,
    "pushedAt": "2024-06-23T08:18:54Z",
    "archived": false,
-   "npmWk": 3891,
+   "npmWk": 3958,
    "topics": [
     "react-native",
     "tabs",
@@ -202,10 +202,10 @@
    "category": "UI",
    "section": "Components",
    "desc": ":sunrise_over_mountains: A React Native module that allows you to use native UI to select media from the device library or directly from the camera.",
-   "stars": 8631,
+   "stars": 8628,
    "pushedAt": "2026-10-13T18:16:43Z",
    "archived": false,
-   "npmWk": 630554,
+   "npmWk": 632986,
    "topics": [
     "react-native",
     "image-picker",
@@ -221,7 +221,7 @@
    "stars": 4805,
    "pushedAt": "2023-01-04T06:15:00Z",
    "archived": false,
-   "npmWk": 378,
+   "npmWk": 507,
    "successor": "callstack/react-native-paper",
    "topics": [
     "react-native",
@@ -234,10 +234,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "Swiper/carousel component for React Native featuring previews, multiple layouts, parallax images, performant handling of huge numbers of items, and more. Compatible with Android & iOS.",
-   "stars": 10481,
+   "stars": 10480,
    "pushedAt": "2024-06-25T15:50:47Z",
    "archived": false,
-   "npmWk": 115866,
+   "npmWk": 113436,
    "topics": [
     "carousel",
     "swiper",
@@ -253,10 +253,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "React Native Calendar Components 🗓️ 📆 ",
-   "stars": 10332,
+   "stars": 10330,
    "pushedAt": "2026-12-06T08:18:52Z",
    "archived": false,
-   "npmWk": 853915,
+   "npmWk": 834175,
    "topics": [
     "react-native",
     "android",
@@ -272,10 +272,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android and web. TypeScript, React 19 / RN 0.81, Eva and Material themes with runtime light/dark switching, on-demand style compilation.",
-   "stars": 10669,
+   "stars": 10668,
    "pushedAt": "2026-10-06T07:17:03Z",
    "archived": false,
-   "npmWk": 815,
+   "npmWk": 760,
    "topics": [
     "react",
     "react-native",
@@ -296,7 +296,7 @@
    "stars": 8016,
    "pushedAt": "2026-12-15T21:43:30Z",
    "archived": false,
-   "npmWk": 14714393,
+   "npmWk": 14722373,
    "topics": []
   },
   {
@@ -305,10 +305,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "iOS/Android image picker with support for camera, video, configurable compression, multiple images and cropping",
-   "stars": 6344,
+   "stars": 6342,
    "pushedAt": "2026-12-03T13:48:22Z",
    "archived": false,
-   "npmWk": 333019,
+   "npmWk": 333589,
    "topics": [
     "react",
     "react-native",
@@ -329,7 +329,7 @@
    "stars": 5643,
    "pushedAt": "2026-12-14T14:42:21Z",
    "archived": false,
-   "npmWk": 80425,
+   "npmWk": 82780,
    "topics": [
     "react-native",
     "splash-screen",
@@ -349,7 +349,7 @@
    "stars": 3772,
    "pushedAt": "2023-04-19T08:31:36Z",
    "archived": false,
-   "npmWk": 912,
+   "npmWk": 968,
    "successor": "callstack/react-native-paper",
    "topics": [
     "react-native",
@@ -368,7 +368,7 @@
    "stars": 3232,
    "pushedAt": "2021-11-02T02:35:55Z",
    "archived": false,
-   "npmWk": 133,
+   "npmWk": 222,
    "topics": [
     "react-native",
     "parallax",
@@ -387,7 +387,7 @@
    "stars": 2521,
    "pushedAt": "2022-04-09T01:31:28Z",
    "archived": false,
-   "npmWk": 7246,
+   "npmWk": 8040,
    "successor": "react-navigation/react-navigation",
    "successorNote": "use drawer navigator",
    "topics": []
@@ -398,10 +398,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "Pixel–perfect, native–looking typographic styles for React Native ✒️",
-   "stars": 3552,
+   "stars": 3551,
    "pushedAt": "2025-01-12T18:46:25Z",
    "archived": false,
-   "npmWk": 37639,
+   "npmWk": 35410,
    "topics": [
     "react",
     "react-native",
@@ -420,7 +420,7 @@
    "stars": 8417,
    "pushedAt": "2026-12-11T10:46:39Z",
    "archived": false,
-   "npmWk": 152085,
+   "npmWk": 152585,
    "topics": [
     "react-native",
     "image",
@@ -441,7 +441,7 @@
    "stars": 2240,
    "pushedAt": "2026-03-19T11:03:16Z",
    "archived": false,
-   "npmWk": 18166,
+   "npmWk": 17002,
    "topics": [
     "blurhash",
     "react-native",
@@ -459,10 +459,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "Material Design for React Native (Android & iOS)",
-   "stars": 14514,
-   "pushedAt": "2026-12-14T15:02:03Z",
+   "stars": 14515,
+   "pushedAt": "2026-12-17T18:29:34Z",
    "archived": false,
-   "npmWk": 632230,
+   "npmWk": 631529,
    "topics": [
     "react-native",
     "material-design",
@@ -479,7 +479,7 @@
    "stars": 2599,
    "pushedAt": "2020-09-16T16:57:25Z",
    "archived": true,
-   "npmWk": 28442,
+   "npmWk": 28096,
    "successor": "software-mansion/react-native-gesture-handler",
    "successorNote": "rebuild on gesture handler",
    "topics": []
@@ -490,7 +490,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "React Native Blur component",
-   "stars": 3878,
+   "stars": 3877,
    "pushedAt": "2026-05-09T11:42:58Z",
    "archived": false,
    "npmWk": 928,
@@ -506,10 +506,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "Progress indicators and spinners for React Native",
-   "stars": 3657,
+   "stars": 3655,
    "pushedAt": "2024-02-05T10:46:07Z",
    "archived": false,
-   "npmWk": 442304,
+   "npmWk": 473877,
    "topics": []
   },
   {
@@ -521,7 +521,7 @@
    "stars": 2970,
    "pushedAt": "2024-04-08T12:39:25Z",
    "archived": false,
-   "npmWk": 1397,
+   "npmWk": 1275,
    "topics": []
   },
   {
@@ -533,7 +533,7 @@
    "stars": 2917,
    "pushedAt": "2024-12-15T09:14:54Z",
    "archived": false,
-   "npmWk": 17159,
+   "npmWk": 16059,
    "topics": []
   },
   {
@@ -545,7 +545,7 @@
    "stars": 2804,
    "pushedAt": "2021-11-08T16:18:57Z",
    "archived": false,
-   "npmWk": 305120,
+   "npmWk": 319151,
    "successorNote": "gap: react-native-image-viewing is a partial alternative",
    "topics": []
   },
@@ -555,10 +555,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "customizable multi-action-button component for react-native",
-   "stars": 2509,
+   "stars": 2508,
    "pushedAt": "2023-02-26T09:04:59Z",
    "archived": false,
-   "npmWk": 3372,
+   "npmWk": 3444,
    "topics": [
     "fab",
     "react-native",
@@ -575,7 +575,7 @@
    "stars": 1909,
    "pushedAt": "2020-01-01T15:09:12Z",
    "archived": true,
-   "npmWk": 1395,
+   "npmWk": 1514,
    "topics": []
   },
   {
@@ -584,10 +584,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "An enhanced, animated, customizable Modal for React Native.",
-   "stars": 5646,
+   "stars": 5645,
    "pushedAt": "2026-01-29T11:46:53Z",
    "archived": false,
-   "npmWk": 977125,
+   "npmWk": 961131,
    "topics": [
     "react-native",
     "react",
@@ -608,7 +608,7 @@
    "stars": 2051,
    "pushedAt": "2021-03-12T10:42:57Z",
    "archived": false,
-   "npmWk": 313,
+   "npmWk": 156,
    "topics": [
     "react-native",
     "react",
@@ -626,7 +626,7 @@
    "stars": 2167,
    "pushedAt": "2023-03-18T11:22:11Z",
    "archived": false,
-   "npmWk": 430,
+   "npmWk": 576,
    "topics": [
     "mapbox-gl",
     "android",
@@ -643,7 +643,7 @@
    "stars": 1953,
    "pushedAt": "2018-07-28T17:08:18Z",
    "archived": false,
-   "npmWk": 67,
+   "npmWk": 113,
    "topics": [
     "react-native"
    ]
@@ -654,7 +654,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "A customizable calendar, time & month picker for React Native (including Persian Jalaali calendar & locale)",
-   "stars": 709,
+   "stars": 708,
    "pushedAt": "2024-05-12T18:33:37Z",
    "archived": false,
    "topics": []
@@ -665,10 +665,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "A collection of animated loading indicators for React Native",
-   "stars": 2429,
+   "stars": 2428,
    "pushedAt": "2024-12-15T09:17:05Z",
    "archived": false,
-   "npmWk": 12016,
+   "npmWk": 11326,
    "topics": []
   },
   {
@@ -677,10 +677,10 @@
    "category": "UI",
    "section": "Components",
    "desc": "High performance listview for React Native and web!",
-   "stars": 5427,
+   "stars": 5426,
    "pushedAt": "2025-03-16T06:14:10Z",
    "archived": false,
-   "npmWk": 1003125,
+   "npmWk": 981213,
    "topics": [
     "react-native",
     "recyclerview",
@@ -701,7 +701,7 @@
    "stars": 2327,
    "pushedAt": "2024-11-10T05:23:08Z",
    "archived": false,
-   "npmWk": 4143,
+   "npmWk": 4368,
    "topics": []
   },
   {
@@ -713,7 +713,7 @@
    "stars": 1564,
    "pushedAt": "2020-04-24T14:19:20Z",
    "archived": false,
-   "npmWk": 260,
+   "npmWk": 299,
    "topics": [
     "chart",
     "javascript",
@@ -730,7 +730,7 @@
    "stars": 1609,
    "pushedAt": "2018-06-25T11:50:37Z",
    "archived": false,
-   "npmWk": 186,
+   "npmWk": 322,
    "topics": []
   },
   {
@@ -742,7 +742,7 @@
    "stars": 2109,
    "pushedAt": "2023-05-05T12:02:07Z",
    "archived": false,
-   "npmWk": 6777,
+   "npmWk": 7496,
    "topics": []
   },
   {
@@ -754,7 +754,7 @@
    "stars": 1402,
    "pushedAt": "2025-10-12T02:44:07Z",
    "archived": false,
-   "npmWk": 562,
+   "npmWk": 637,
    "topics": []
   },
   {
@@ -783,7 +783,7 @@
    "stars": 2218,
    "pushedAt": "2026-01-31T17:48:02Z",
    "archived": false,
-   "npmWk": 18378,
+   "npmWk": 18913,
    "topics": []
   },
   {
@@ -795,7 +795,7 @@
    "stars": 1984,
    "pushedAt": "2024-08-15T14:55:50Z",
    "archived": true,
-   "npmWk": 689367,
+   "npmWk": 665289,
    "topics": [
     "react-native",
     "react",
@@ -813,7 +813,7 @@
    "stars": 1751,
    "pushedAt": "2022-05-29T03:52:37Z",
    "archived": false,
-   "npmWk": 1796,
+   "npmWk": 2031,
    "topics": []
   },
   {
@@ -825,7 +825,7 @@
    "stars": 2591,
    "pushedAt": "2024-08-27T20:12:04Z",
    "archived": false,
-   "npmWk": 228749,
+   "npmWk": 238919,
    "topics": [
     "react-native",
     "accordion",
@@ -842,7 +842,7 @@
    "stars": 1137,
    "pushedAt": "2018-10-01T08:50:33Z",
    "archived": false,
-   "npmWk": 1464,
+   "npmWk": 1672,
    "topics": []
   },
   {
@@ -861,7 +861,7 @@
    "stars": 1406,
    "pushedAt": "2022-01-24T11:08:05Z",
    "archived": false,
-   "npmWk": 506,
+   "npmWk": 546,
    "topics": []
   },
   {
@@ -880,7 +880,7 @@
     "helper",
     "clean-code"
    ],
-   "npmWk": 7483
+   "npmWk": 10050
   },
   {
    "listed": "appintheair/react-native-looped-carousel",
@@ -889,7 +889,7 @@
    "section": "Components",
    "desc": ":carousel_horse: Looped carousel for React Native",
    "stars": 1479,
-   "pushedAt": "2026-12-06T22:13:50Z",
+   "pushedAt": "2026-12-17T02:24:54Z",
    "archived": false,
    "topics": [
     "react",
@@ -904,7 +904,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "React Native component for creating animated, circular progress with ReactART",
-   "stars": 2244,
+   "stars": 2243,
    "pushedAt": "2025-08-13T10:49:09Z",
    "archived": false,
    "topics": [
@@ -922,7 +922,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "A react native modals library. Swipeable. Highly customizable. Support multi modals & Support custom animation. For IOS & Android.",
-   "stars": 2202,
+   "stars": 2201,
    "pushedAt": "2024-06-19T12:57:31Z",
    "archived": false,
    "topics": [
@@ -942,7 +942,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "The best large list component for React Native.",
-   "stars": 2334,
+   "stars": 2333,
    "pushedAt": "2022-03-14T15:01:28Z",
    "archived": false,
    "topics": [
@@ -990,7 +990,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "An alert to notify users about an error or something else",
-   "stars": 1873,
+   "stars": 1872,
    "pushedAt": "2026-06-06T23:35:58Z",
    "archived": false,
    "topics": [
@@ -1074,7 +1074,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "React Native flashbar and top notification alert utility",
-   "stars": 1528,
+   "stars": 1526,
    "pushedAt": "2024-12-16T13:35:08Z",
    "archived": true,
    "topics": [
@@ -1091,7 +1091,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "📈 One library to rule all charts for React Native 📊",
-   "stars": 2394,
+   "stars": 2393,
    "pushedAt": "2024-08-21T01:06:53Z",
    "archived": false,
    "topics": [
@@ -1111,7 +1111,7 @@
    "category": "UI",
    "section": "Components",
    "desc": " :raised_hands:  A pure JS react-native component to render a masonry~ish layout for images with support for dynamic columns, progressive image loading, device rotation, on-press handlers, and headers/captions.",
-   "stars": 1373,
+   "stars": 1372,
    "pushedAt": "2023-01-11T01:07:10Z",
    "archived": false,
    "topics": [
@@ -1150,7 +1150,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "🏖️ Display some placeholder stuff before rendering your text or media content in React Native",
-   "stars": 2117,
+   "stars": 2115,
    "pushedAt": "2023-01-26T13:18:17Z",
    "archived": false,
    "topics": [
@@ -1455,7 +1455,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "Parse text and make them into multiple React Native Text elements",
-   "stars": 1245,
+   "stars": 1244,
    "pushedAt": "2023-06-09T06:21:16Z",
    "archived": false,
    "topics": [
@@ -1579,7 +1579,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "React Native wrappers for https://github.com/afollestad/material-dialogs",
-   "stars": 604,
+   "stars": 602,
    "pushedAt": "2023-12-23T22:29:40Z",
    "archived": false,
    "topics": [
@@ -1595,7 +1595,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "Galio is a beautifully designed, Free and Open Source React Native Framework",
-   "stars": 3206,
+   "stars": 3205,
    "pushedAt": "2025-10-21T14:00:01Z",
    "archived": false,
    "topics": [
@@ -1615,7 +1615,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "A sibling elements manager.",
-   "stars": 733,
+   "stars": 732,
    "pushedAt": "2024-05-16T01:59:14Z",
    "archived": false,
    "topics": []
@@ -1916,7 +1916,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "React Native button component. Awesome Button is a 3D at 60fps, progress enabled, social ready, extendable, production ready component that renders an awesome animated set of UI buttons. 📱 ",
-   "stars": 1277,
+   "stars": 1275,
    "pushedAt": "2026-08-31T15:40:53Z",
    "archived": false,
    "topics": [
@@ -2320,7 +2320,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "Placeholder/ Skeleton of React Native",
-   "stars": 1088,
+   "stars": 1087,
    "pushedAt": "2024-02-20T11:04:59Z",
    "archived": false,
    "topics": [
@@ -2834,7 +2834,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "Phone input box for React Native",
-   "stars": 394,
+   "stars": 395,
    "pushedAt": "2022-11-09T12:32:46Z",
    "archived": false,
    "topics": [
@@ -4212,7 +4212,7 @@
    "desc": "♻️   A pull down to refresh control for react native.",
    "stars": 68,
    "pushedAt": "2018-12-25T01:51:48Z",
-   "archived": false,
+   "archived": true,
    "topics": [
     "react-native",
     "refresh"
@@ -5263,7 +5263,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "Fast and simple in-app notifications for React Native",
-   "stars": 1435,
+   "stars": 1434,
    "pushedAt": "2025-03-17T00:31:09Z",
    "archived": false,
    "topics": [
@@ -6418,7 +6418,7 @@
    "section": "Components",
    "desc": "Routing and navigation for React Native and Web apps",
    "stars": 24543,
-   "pushedAt": "2026-12-15T22:28:49Z",
+   "pushedAt": "2026-12-17T18:40:00Z",
    "archived": false,
    "topics": [
     "react",
@@ -6433,7 +6433,7 @@
    "category": "Navigation",
    "section": "Components",
    "desc": "A complete native navigation solution for React Native",
-   "stars": 13174,
+   "stars": 13173,
    "pushedAt": "2026-11-03T10:20:34Z",
    "archived": false,
    "topics": [
@@ -6461,7 +6461,7 @@
    "category": "Navigation",
    "section": "Components",
    "desc": "The first declarative React Native router",
-   "stars": 8904,
+   "stars": 8903,
    "pushedAt": "2023-06-28T10:35:04Z",
    "archived": false,
    "successor": "react-navigation/react-navigation",
@@ -6917,8 +6917,8 @@
    "category": "Navigation",
    "section": "Components",
    "desc": "A framework for building native applications using React",
-   "stars": 127138,
-   "pushedAt": "2026-12-16T07:35:30Z",
+   "stars": 127146,
+   "pushedAt": "2026-12-17T19:51:02Z",
    "archived": false,
    "topics": [
     "android",
@@ -7316,7 +7316,7 @@
    "category": "Analytics",
    "section": "Components",
    "desc": "A React Native wrapper for Mixpanel tracking",
-   "stars": 450,
+   "stars": 451,
    "pushedAt": "2021-11-18T18:53:20Z",
    "archived": true,
    "topics": [
@@ -7391,7 +7391,7 @@
    "category": "Utils & Infra",
    "section": "Components",
    "desc": "Gray box end-to-end testing and automation framework for mobile apps",
-   "stars": 12065,
+   "stars": 12064,
    "pushedAt": "2026-11-19T12:24:49Z",
    "archived": false,
    "topics": [
@@ -7439,7 +7439,7 @@
    "category": "Utils & Infra",
    "section": "Components",
    "desc": "👁 Visual Regression Testing for Storybook",
-   "stars": 1915,
+   "stars": 1914,
    "pushedAt": "2026-10-29T15:59:42Z",
    "archived": false,
    "topics": [
@@ -7955,7 +7955,7 @@
    "category": "Forms",
    "section": "Components",
    "desc": "Build forms in React, without the tears 😭 ",
-   "stars": 34294,
+   "stars": 34293,
    "pushedAt": "2025-11-10T17:02:06Z",
    "archived": false,
    "topics": [
@@ -7975,8 +7975,8 @@
    "category": "Forms",
    "section": "Components",
    "desc": "📋 React Hooks for form state management and validation (Web + React Native)",
-   "stars": 44949,
-   "pushedAt": "2026-12-16T03:31:17Z",
+   "stars": 44956,
+   "pushedAt": "2026-12-16T23:22:46Z",
    "archived": false,
    "topics": [
     "typescript",
@@ -8183,7 +8183,7 @@
    "category": "Geolocation",
    "section": "Components",
    "desc": "Sophisticated, battery-conscious background-geolocation with motion-detection",
-   "stars": 2956,
+   "stars": 2955,
    "pushedAt": "2026-12-15T16:38:20Z",
    "archived": false,
    "topics": [
@@ -8201,7 +8201,7 @@
    "category": "Geolocation",
    "section": "Components",
    "desc": "Background and foreground geolocation plugin for React Native. Tracks user when app is running in background.",
-   "stars": 1351,
+   "stars": 1350,
    "pushedAt": "2024-08-20T03:31:58Z",
    "archived": false,
    "topics": []
@@ -8300,7 +8300,7 @@
    "category": "Internationalization",
    "section": "Components",
    "desc": "A JavaScript Internationalization Framework",
-   "stars": 3874,
+   "stars": 3873,
    "pushedAt": "2024-11-14T00:04:17Z",
    "archived": true,
    "topics": [
@@ -8316,7 +8316,7 @@
    "category": "Internationalization",
    "section": "Components",
    "desc": "🌍 A toolbox for your React Native app localization",
-   "stars": 2438,
+   "stars": 2439,
    "pushedAt": "2026-12-07T11:29:54Z",
    "archived": false,
    "topics": [
@@ -8397,7 +8397,7 @@
    "category": "Internationalization",
    "section": "Components",
    "desc": "React Native + i18n.js",
-   "stars": 2171,
+   "stars": 2170,
    "pushedAt": "2024-02-01T09:27:31Z",
    "archived": false,
    "topics": [],
@@ -8409,7 +8409,7 @@
    "category": "Internationalization",
    "section": "Components",
    "desc": "🌍 A toolbox for your React Native app localization",
-   "stars": 2438,
+   "stars": 2439,
    "pushedAt": "2026-12-07T11:29:54Z",
    "archived": false,
    "topics": [
@@ -8429,7 +8429,7 @@
    "category": "Build & Development",
    "section": "Components",
    "desc": "A desktop app for inspecting your React JS and React Native projects. macOS, Linux, and Windows.",
-   "stars": 15605,
+   "stars": 15603,
    "pushedAt": "2026-11-12T22:26:18Z",
    "archived": false,
    "topics": [
@@ -8449,7 +8449,7 @@
    "category": "Build & Development",
    "section": "Components",
    "desc": "React Native module for CodePush",
-   "stars": 9105,
+   "stars": 9104,
    "pushedAt": "2025-05-20T11:58:16Z",
    "archived": true,
    "successor": "expo/expo",
@@ -8606,7 +8606,7 @@
    "category": "Styling",
    "section": "Components",
    "desc": "Fast, expressive styling for React. Server components, client components, streaming SSR, React Native—one API.",
-   "stars": 40995,
+   "stars": 40992,
    "pushedAt": "2026-12-12T08:13:01Z",
    "archived": false,
    "topics": [
@@ -8624,7 +8624,7 @@
    "category": "Styling",
    "section": "Components",
    "desc": "👩‍🎤 CSS-in-JS library designed for high performance style composition",
-   "stars": 18041,
+   "stars": 18040,
    "pushedAt": "2026-10-23T11:24:31Z",
    "archived": false,
    "topics": [
@@ -8841,8 +8841,8 @@
    "category": "System",
    "section": "Components",
    "desc": "🔥 A well-tested feature-rich modular Firebase implementation for React Native. Supports both iOS & Android platforms for all Firebase services.",
-   "stars": 12337,
-   "pushedAt": "2026-12-15T15:08:48Z",
+   "stars": 12336,
+   "pushedAt": "2026-12-17T09:48:00Z",
    "archived": false,
    "topics": [
     "firebase",
@@ -8862,7 +8862,7 @@
    "category": "System",
    "section": "Components",
    "desc": "React Native Local and Remote Notifications",
-   "stars": 6787,
+   "stars": 6785,
    "pushedAt": "2024-01-30T05:26:00Z",
    "archived": true,
    "topics": [
@@ -8878,7 +8878,7 @@
    "category": "System",
    "section": "Components",
    "desc": "Device Information for React Native iOS and Android",
-   "stars": 6681,
+   "stars": 6680,
    "pushedAt": "2026-12-15T05:33:06Z",
    "archived": false,
    "topics": [
@@ -8907,7 +8907,7 @@
    "category": "System",
    "section": "Components",
    "desc": "Bring some 12 factor love to your mobile apps!",
-   "stars": 4952,
+   "stars": 4950,
    "pushedAt": "2026-12-05T14:59:07Z",
    "archived": false,
    "topics": []
@@ -8956,7 +8956,7 @@
    "category": "System",
    "section": "Components",
    "desc": "React Native Notifications",
-   "stars": 3333,
+   "stars": 3332,
    "pushedAt": "2026-10-05T13:40:07Z",
    "archived": false,
    "topics": []
@@ -8967,7 +8967,7 @@
    "category": "System",
    "section": "Components",
    "desc": "React Native binding for iOS ARKit",
-   "stars": 1739,
+   "stars": 1740,
    "pushedAt": "2023-01-11T18:46:48Z",
    "archived": false,
    "topics": [
@@ -8984,7 +8984,7 @@
    "category": "System",
    "section": "Components",
    "desc": "An unified permissions API for React Native on iOS, Android and Windows.",
-   "stars": 4368,
+   "stars": 4366,
    "pushedAt": "2026-12-09T09:39:47Z",
    "archived": false,
    "topics": [
@@ -9000,7 +9000,7 @@
    "category": "System",
    "section": "Components",
    "desc": ":key: Keychain Access for React Native",
-   "stars": 3490,
+   "stars": 3488,
    "pushedAt": "2026-12-14T19:20:43Z",
    "archived": false,
    "topics": [
@@ -9033,7 +9033,7 @@
    "category": "System",
    "section": "Components",
    "desc": "React Native Contacts",
-   "stars": 1711,
+   "stars": 1712,
    "pushedAt": "2026-12-10T11:39:08Z",
    "archived": false,
    "topics": [
@@ -9062,7 +9062,7 @@
    "section": "Components",
    "desc": "OneSignal makes engaging customers simple and is the fastest, most reliable service to send push notifications, in-app messages, SMS, and emails. This plugin makes it easy to integrate your React Native app with OneSignal. https://onesignal.com",
    "stars": 1585,
-   "pushedAt": "2026-12-16T01:43:19Z",
+   "pushedAt": "2026-12-16T21:29:54Z",
    "archived": false,
    "topics": [
     "react-native",
@@ -9094,7 +9094,7 @@
    "category": "System",
    "section": "Components",
    "desc": "🗻 Resize local images with React Native",
-   "stars": 1655,
+   "stars": 1654,
    "pushedAt": "2026-12-05T01:49:59Z",
    "archived": false,
    "topics": [
@@ -9144,7 +9144,7 @@
    "category": "System",
    "section": "Components",
    "desc": "Moved to the OpenIAP monorepo: github.com/hyodotdev/openiap (libraries/react-native-iap). In App Purchase module for React Native.",
-   "stars": 3217,
+   "stars": 3216,
    "pushedAt": "2026-08-04T14:24:47Z",
    "archived": true,
    "topics": [
@@ -9192,7 +9192,7 @@
    "section": "Components",
    "desc": "Periodic callbacks in the background for both IOS and Android",
    "stars": 1607,
-   "pushedAt": "2026-12-15T16:58:30Z",
+   "pushedAt": "2026-12-17T20:29:09Z",
    "archived": false,
    "topics": [],
    "npmWk": 132509
@@ -9214,7 +9214,7 @@
    "category": "System",
    "section": "Components",
    "desc": "A developer friendly approach for sensors in React Native",
-   "stars": 937,
+   "stars": 938,
    "pushedAt": "2026-12-10T04:13:28Z",
    "archived": false,
    "topics": [
@@ -9464,7 +9464,7 @@
    "category": "System",
    "section": "Components",
    "desc": "Initiate a phone call in React Native",
-   "stars": 172,
+   "stars": 173,
    "pushedAt": "2026-10-03T23:56:37Z",
    "archived": false,
    "topics": [
@@ -10176,7 +10176,7 @@
    "category": "Media",
    "section": "Components",
    "desc": "A Camera component for React Native. Also supports barcode scanning!",
-   "stars": 9616,
+   "stars": 9617,
    "pushedAt": "2023-06-07T10:03:10Z",
    "archived": true,
    "successor": "mrousavy/react-native-vision-camera",
@@ -10196,7 +10196,7 @@
    "section": "Components",
    "desc": "A <Video /> component for react-native",
    "stars": 7772,
-   "pushedAt": "2026-12-16T03:45:39Z",
+   "pushedAt": "2026-12-17T03:55:02Z",
    "archived": false,
    "topics": []
   },
@@ -10206,7 +10206,7 @@
    "category": "Media",
    "section": "Components",
    "desc": "React Native module for playing sound clips",
-   "stars": 2924,
+   "stars": 2923,
    "pushedAt": "2026-02-12T08:27:06Z",
    "archived": false,
    "topics": []
@@ -10244,7 +10244,7 @@
    "category": "Media",
    "section": "Components",
    "desc": "A high performance, easy to use, rock solid camera library for React Native apps.",
-   "stars": 2719,
+   "stars": 2720,
    "pushedAt": "2026-08-03T22:12:29Z",
    "archived": false,
    "topics": [
@@ -10712,8 +10712,8 @@
    "category": "Storage",
    "section": "Components",
    "desc": "The local-first database that runs on every JS runtime and replicates with your existing backend - no vendor, no lock-in - https://rxdb.info/",
-   "stars": 23470,
-   "pushedAt": "2026-12-16T04:26:39Z",
+   "stars": 23468,
+   "pushedAt": "2026-12-17T15:20:56Z",
    "archived": false,
    "topics": [
     "database",
@@ -10733,7 +10733,7 @@
    "category": "Storage",
    "section": "Components",
    "desc": "🍉 Reactive & asynchronous database for powerful React and React Native apps ⚡️",
-   "stars": 11803,
+   "stars": 11802,
    "pushedAt": "2026-09-16T12:21:16Z",
    "archived": false,
    "topics": [
@@ -10752,7 +10752,7 @@
    "category": "Storage",
    "section": "Components",
    "desc": " Realm is a mobile database: an alternative to SQLite & key-value stores",
-   "stars": 5996,
+   "stars": 5995,
    "pushedAt": "2026-12-14T19:30:04Z",
    "archived": false,
    "topics": [
@@ -10845,7 +10845,7 @@
    "category": "Storage",
    "section": "Components",
    "desc": "SQLite3 Native Plugin for React Native for iOS, Android, Windows and macOS.",
-   "stars": 388,
+   "stars": 387,
    "pushedAt": "2026-04-02T05:49:39Z",
    "archived": false,
    "topics": [
@@ -10888,7 +10888,7 @@
    "section": "Components",
    "desc": "PouchDB adapter using ReactNative SQLite as its backing store",
    "stars": 171,
-   "pushedAt": "2026-12-16T04:37:19Z",
+   "pushedAt": "2026-12-17T13:17:35Z",
    "archived": false,
    "topics": [
     "pouchdb",
@@ -10990,7 +10990,7 @@
    "category": "Backend",
    "section": "Components",
    "desc": "Search UI components for React and Vue",
-   "stars": 4922,
+   "stars": 4921,
    "pushedAt": "2026-12-15T22:01:07Z",
    "archived": false,
    "topics": [
@@ -11049,7 +11049,7 @@
    "category": "Backend",
    "section": "Components",
    "desc": "A React Native module to upload files and camera roll assets.",
-   "stars": 510,
+   "stars": 509,
    "pushedAt": "2026-02-05T00:59:44Z",
    "archived": false,
    "topics": []
@@ -11071,7 +11071,7 @@
    "category": "Backend",
    "section": "Components",
    "desc": "Pure JavaScript React Native library for uploading to AWS S3",
-   "stars": 398,
+   "stars": 397,
    "pushedAt": "2021-04-22T06:22:51Z",
    "archived": false,
    "topics": []
@@ -11476,7 +11476,7 @@
    "category": "Integrations",
    "section": "Components",
    "desc": "Facebook Account Kit SDK wrapper for React Native",
-   "stars": 321,
+   "stars": 322,
    "pushedAt": "2023-01-11T00:58:19Z",
    "archived": false,
    "topics": [
@@ -11571,7 +11571,7 @@
    "category": "Integrations",
    "section": "Components",
    "desc": "A React-Native Bridge for the Google Dialogflow (API.AI) SDK",
-   "stars": 208,
+   "stars": 207,
    "pushedAt": "2023-05-04T19:18:49Z",
    "archived": false,
    "topics": [
@@ -12064,7 +12064,7 @@
    "section": "Components",
    "desc": "React Native around the Agora RTC SDKs for Android and iOS agora",
    "stars": 652,
-   "pushedAt": "2026-11-30T04:20:32Z",
+   "pushedAt": "2026-12-17T07:01:17Z",
    "archived": false,
    "topics": [
     "agora",
@@ -12129,7 +12129,7 @@
    "category": "Monetization",
    "section": "Components",
    "desc": "A react-native component for Google AdMob banners",
-   "stars": 1122,
+   "stars": 1121,
    "pushedAt": "2023-01-03T16:56:10Z",
    "archived": false,
    "topics": [],
@@ -12196,7 +12196,7 @@
    "category": "Animation",
    "section": "Components",
    "desc": "Standard set of easy to use animations and declarative transitions for React Native",
-   "stars": 9920,
+   "stars": 9919,
    "pushedAt": "2023-10-26T16:46:05Z",
    "archived": false,
    "topics": [
@@ -12223,8 +12223,8 @@
    "category": "Animation",
    "section": "Components",
    "desc": "React Native's Animated library reimplemented",
-   "stars": 11147,
-   "pushedAt": "2026-12-16T00:28:09Z",
+   "stars": 11148,
+   "pushedAt": "2026-12-17T17:43:10Z",
    "archived": false,
    "topics": [
     "animation",
@@ -12258,7 +12258,7 @@
    "category": "Animation",
    "section": "Components",
    "desc": "Create magical move transitions between scenes in react-native 🐰🎩✨",
-   "stars": 967,
+   "stars": 966,
    "pushedAt": "2021-12-01T18:52:17Z",
    "archived": true,
    "topics": [
@@ -12362,7 +12362,7 @@
    "category": "Extension",
    "section": "Components",
    "desc": "React-Native library for the WidgetKit framework. Integrate a Widget into your App 🍏📱",
-   "stars": 181,
+   "stars": 180,
    "pushedAt": "2021-06-24T14:21:21Z",
    "archived": false,
    "topics": [
@@ -12376,19 +12376,19 @@
    "repo": "react/react-native-web",
    "category": "Other Platforms",
    "section": "Components",
-   "desc": "Cross-platform React UI packages",
-   "stars": 22198,
-   "pushedAt": "2026-12-15T13:34:39Z",
+   "desc": "React Native components and APIs for the web",
+   "stars": 22199,
+   "pushedAt": "2026-12-17T20:33:40Z",
    "archived": false,
    "topics": [
     "react",
     "react-components",
-    "gui-framework",
     "css-in-js",
     "react-native",
     "react-native-web",
     "cross-platform",
-    "react-dom"
+    "react-dom",
+    "react-ui"
    ]
   },
   {
@@ -12397,7 +12397,7 @@
    "category": "Other Platforms",
    "section": "Components",
    "desc": "[deprecated in favor of https://microsoft.github.io/react-native-windows/] React Native for macOS is an experimental fork for writing desktop apps using Cocoa",
-   "stars": 11177,
+   "stars": 11178,
    "pushedAt": "2024-02-13T08:45:11Z",
    "archived": false,
    "topics": []
@@ -12420,8 +12420,8 @@
    "category": "Other Platforms",
    "section": "Components",
    "desc": "A framework for building native Windows apps with React.",
-   "stars": 17397,
-   "pushedAt": "2026-12-16T05:15:41Z",
+   "stars": 17398,
+   "pushedAt": "2026-12-17T19:53:22Z",
    "archived": false,
    "topics": [
     "uwp",
@@ -12472,7 +12472,7 @@
    "category": "Utilities",
    "section": "Utilities",
    "desc": "⚛️ A web tool to support React Native developers in upgrading their apps.",
-   "stars": 4075,
+   "stars": 4074,
    "pushedAt": "2026-11-24T00:32:49Z",
    "archived": false,
    "topics": [
@@ -12489,7 +12489,7 @@
    "category": "Utilities",
    "section": "Utilities",
    "desc": "The standalone app based on official debugger of React Native, and includes React Inspector / Redux DevTools",
-   "stars": 10427,
+   "stars": 10426,
    "pushedAt": "2023-10-21T02:55:24Z",
    "archived": false,
    "topics": [
@@ -12507,7 +12507,7 @@
    "category": "Utilities",
    "section": "Utilities",
    "desc": "Haul is a command line tool for developing React Native apps, powered by Webpack",
-   "stars": 3667,
+   "stars": 3666,
    "pushedAt": "2022-03-09T23:54:54Z",
    "archived": false,
    "successor": "facebook/metro",
@@ -12555,7 +12555,7 @@
    "category": "Utilities",
    "section": "Utilities",
    "desc": "Rename react-native app with just one command",
-   "stars": 2774,
+   "stars": 2773,
    "pushedAt": "2026-08-04T03:09:16Z",
    "archived": false,
    "topics": [
@@ -12808,7 +12808,7 @@
    "category": "Seeds",
    "section": "Seeds",
    "desc": "Infinite Red's battle-tested React Native project boilerplate, along with a CLI, component/model generators, and more! 9 years of continuous development and counting.",
-   "stars": 19961,
+   "stars": 19958,
    "pushedAt": "2026-11-11T23:07:46Z",
    "archived": false,
    "topics": [
@@ -12871,7 +12871,7 @@
    "category": "Seeds",
    "section": "Seeds",
    "desc": "React Native Starter App with NativeBase + CodePush + Redux",
-   "stars": 1571,
+   "stars": 1572,
    "pushedAt": "2018-09-12T01:05:08Z",
    "archived": false,
    "topics": [
@@ -12944,7 +12944,7 @@
    "category": "Seeds",
    "section": "Seeds",
    "desc": "🚀A powerful react native starter template that bootstraps development of your mobile application ",
-   "stars": 2512,
+   "stars": 2511,
    "pushedAt": "2026-11-26T16:56:17Z",
    "archived": false,
    "topics": [
@@ -13013,7 +13013,7 @@
    "category": "Seeds",
    "section": "Seeds",
    "desc": "🚀🚀🚀 Unified Development Platform for iOS, tvOS, Android, Android TV, Android Wear, Web, Tizen TV, Tizen Watch, Tizen Mobile, LG webOS, macOS/OSX, Windows, KaiOS, FirefoxOS Firefox TV platforms",
-   "stars": 1974,
+   "stars": 1972,
    "pushedAt": "2026-10-30T13:29:31Z",
    "archived": false,
    "topics": [
@@ -13107,7 +13107,7 @@
    "category": "Seeds",
    "section": "Seeds",
    "desc": "React Native Typescript starter kit / template (Redux Thunk + React Native Navigation v7)",
-   "stars": 281,
+   "stars": 280,
    "pushedAt": "2023-03-04T03:31:21Z",
    "archived": false,
    "topics": [
@@ -13173,7 +13173,7 @@
    "category": "Seeds",
    "section": "Seeds",
    "desc": "A react-native starter kit using  RN0.63, Flipper support, LogBox, AndroidX,  Hooks workflow,  easy-peasy, code-push, Themes support and much more ",
-   "stars": 255,
+   "stars": 254,
    "pushedAt": "2023-03-04T03:39:53Z",
    "archived": true,
    "topics": [
@@ -13374,7 +13374,7 @@
    "category": "Libraries",
    "section": "Libraries",
    "desc": "Cross-Platform React Native UI Toolkit",
-   "stars": 25875,
+   "stars": 25872,
    "pushedAt": "2026-05-21T14:17:40Z",
    "archived": false,
    "successor": "react-native-elements/react-native-elements",
@@ -13500,7 +13500,7 @@
    "section": "Open Source Apps",
    "desc": "The Art World in Your Pocket or Your Trendy Tech Company's Tote, Artsy's mobile app.",
    "stars": 3793,
-   "pushedAt": "2026-12-16T05:14:18Z",
+   "pushedAt": "2026-12-17T14:29:26Z",
    "archived": false,
    "topics": [
     "objective-c",
@@ -13565,7 +13565,7 @@
    "category": "Open Source Apps",
    "section": "Open Source Apps",
    "desc": "GitHub in your pocket :iphone:",
-   "stars": 4778,
+   "stars": 4777,
    "pushedAt": "2024-06-24T02:05:41Z",
    "archived": false,
    "topics": [
@@ -13598,7 +13598,7 @@
    "category": "Open Source Apps",
    "section": "Open Source Apps",
    "desc": "iReading App  Write In React-Native",
-   "stars": 3395,
+   "stars": 3394,
    "pushedAt": "2022-12-06T19:46:32Z",
    "archived": false,
    "topics": [
@@ -13742,7 +13742,7 @@
    "category": "Open Source Apps",
    "section": "Open Source Apps",
    "desc": "Boostnote for iOS and Android 🚀",
-   "stars": 803,
+   "stars": 802,
    "pushedAt": "2020-02-21T07:55:01Z",
    "archived": true,
    "topics": [
@@ -14008,7 +14008,7 @@
    "category": "Open Source Apps",
    "section": "Open Source Apps",
    "desc": "A collection of examples for using React Native in an existing iOS application",
-   "stars": 225,
+   "stars": 224,
    "pushedAt": "2018-07-10T16:20:53Z",
    "archived": false,
    "topics": []
@@ -14133,8 +14133,8 @@
    "category": "Open Source Apps",
    "section": "Open Source Apps",
    "desc": "Open-source, secure collaboration for defense and government.",
-   "stars": 2430,
-   "pushedAt": "2026-12-16T02:45:24Z",
+   "stars": 2429,
+   "pushedAt": "2026-12-17T20:19:12Z",
    "archived": false,
    "topics": [
     "hacktoberfest",
@@ -14973,8 +14973,8 @@
    "category": "Open Source Apps",
    "section": "Open Source Apps",
    "desc": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
-   "stars": 57640,
-   "pushedAt": "2026-12-15T18:58:07Z",
+   "stars": 57673,
+   "pushedAt": "2026-12-17T15:23:55Z",
    "archived": false,
    "topics": [
     "react-native",
@@ -15157,8 +15157,8 @@
    "category": "Open Source Apps",
    "section": "Open Source Apps",
    "desc": "Understand and reduce your carbon footprint 🌱 iOS & Android.",
-   "stars": 539,
-   "pushedAt": "2026-03-13T09:23:33Z",
+   "stars": 540,
+   "pushedAt": "2026-12-16T19:41:09Z",
    "archived": false,
    "topics": [
     "react-native",
@@ -15208,7 +15208,7 @@
    "category": "Frameworks",
    "section": "Frameworks",
    "desc": "Mobile-first, accessible components for React Native & Web to build consistent UI across Android, iOS and Web.",
-   "stars": 20360,
+   "stars": 20361,
    "pushedAt": "2026-01-31T17:46:33Z",
    "archived": false,
    "successor": "gluestack/gluestack-ui",
@@ -15230,7 +15230,7 @@
    "category": "Frameworks",
    "section": "Frameworks",
    "desc": "A UI library for react native, provides 20+ pure JS(ES6) components, focusing on content display and action control.",
-   "stars": 2926,
+   "stars": 2925,
    "pushedAt": "2021-05-29T08:52:27Z",
    "archived": false,
    "topics": [
@@ -15382,7 +15382,7 @@
    "category": "Releases",
    "section": "Releases",
    "desc": "React Native releases",
-   "stars": 1509,
+   "stars": 1508,
    "pushedAt": "2022-06-17T11:11:24Z",
    "archived": true,
    "topics": [
@@ -15451,7 +15451,7 @@
    "category": "UI",
    "section": "Components",
    "desc": "Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler.",
-   "stars": 14341,
+   "stars": 14340,
    "pushedAt": "2026-12-13T04:05:38Z",
    "archived": false,
    "addedByAudit": true,
@@ -15472,8 +15472,8 @@
    "category": "Build & Development",
    "section": "Components",
    "desc": "🔥 Insanely fast native C++, Swift or Kotlin modules with a statically compiled binding layer to JSI",
-   "stars": 2030,
-   "pushedAt": "2026-12-05T18:36:17Z",
+   "stars": 2033,
+   "pushedAt": "2026-12-17T10:46:49Z",
    "archived": false,
    "addedByAudit": true,
    "topics": [
@@ -15513,8 +15513,8 @@
    "category": "UI",
    "section": "Gestures",
    "desc": "Declarative API exposing platform native touch and gesture system to React Native.",
-   "stars": 6814,
-   "pushedAt": "2026-12-16T07:38:36Z",
+   "stars": 6813,
+   "pushedAt": "2026-12-16T13:39:28Z",
    "archived": false,
    "addedByAudit": true,
    "topics": [
@@ -15530,7 +15530,7 @@
    "section": "Navigation",
    "desc": "Native navigation primitives for your React Native app.",
    "stars": 3764,
-   "pushedAt": "2026-12-16T07:38:32Z",
+   "pushedAt": "2026-12-17T16:10:39Z",
    "archived": false,
    "addedByAudit": true,
    "topics": [
@@ -15557,7 +15557,7 @@
    "category": "UI",
    "section": "Modal & Overlays",
    "desc": "A performant interactive bottom sheet with fully configurable options 🚀",
-   "stars": 9113,
+   "stars": 9111,
    "pushedAt": "2026-05-09T18:28:02Z",
    "archived": false,
    "addedByAudit": true,
@@ -15578,7 +15578,7 @@
    "section": "Camera",
    "desc": "📸 A powerful, high-performance React Native Camera library.",
    "stars": 9690,
-   "pushedAt": "2026-12-15T14:33:00Z",
+   "pushedAt": "2026-12-17T14:35:16Z",
    "archived": false,
    "addedByAudit": true,
    "topics": [
@@ -15614,8 +15614,8 @@
    "category": "Frameworks",
    "section": "Frameworks",
    "desc": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web.",
-   "stars": 54123,
-   "pushedAt": "2026-12-16T06:55:30Z",
+   "stars": 54140,
+   "pushedAt": "2026-12-17T20:32:28Z",
    "archived": false,
    "addedByAudit": true,
    "topics": [
@@ -15635,7 +15635,7 @@
    "category": "Web",
    "section": "WebView",
    "desc": "React Native Cross-Platform WebView",
-   "stars": 7203,
+   "stars": 7204,
    "pushedAt": "2026-11-14T11:07:12Z",
    "archived": false,
    "addedByAudit": true,
@@ -15647,8 +15647,8 @@
    "category": "Storage",
    "section": "Storage",
    "desc": "An asynchronous, persistent, key-value storage system for React Native.",
-   "stars": 5072,
-   "pushedAt": "2026-12-15T22:25:22Z",
+   "stars": 5070,
+   "pushedAt": "2026-12-17T09:32:21Z",
    "archived": false,
    "addedByAudit": true,
    "topics": [],
@@ -15660,7 +15660,7 @@
    "category": "Utils & Infra",
    "section": "Networking",
    "desc": "React Native Network Info API for Android & iOS",
-   "stars": 2176,
+   "stars": 2175,
    "pushedAt": "2026-12-15T23:58:27Z",
    "archived": false,
    "addedByAudit": true,
@@ -15676,7 +15676,7 @@
    "category": "UI",
    "section": "Date & Time",
    "desc": "React Native date & time picker component for iOS, Android and Windows",
-   "stars": 2913,
+   "stars": 2910,
    "pushedAt": "2026-12-10T09:53:14Z",
    "archived": false,
    "addedByAudit": true,
@@ -15712,7 +15712,7 @@
    "category": "System",
    "section": "Clipboard",
    "desc": "React Native Clipboard API for both iOS and Android.",
-   "stars": 769,
+   "stars": 768,
    "pushedAt": "2026-12-07T14:46:26Z",
    "archived": false,
    "addedByAudit": true,
@@ -15728,7 +15728,7 @@
    "category": "UI",
    "section": "Layout",
    "desc": "A flexible way to handle safe area insets in JS. Also works on Android and Web! ",
-   "stars": 2772,
+   "stars": 2771,
    "pushedAt": "2026-11-04T04:15:14Z",
    "archived": false,
    "addedByAudit": true,
